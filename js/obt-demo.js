@@ -25,7 +25,7 @@
 
   var PAR_PERSONNE_NUIT = 4300; // 43 € la nuitée, comptée par personne
 
-  var IMG = "images/";
+  var IMG = "assets/img/";
   var LOGEMENTS = [
     { id: "villa", name: "La Villa Beau Séjour, toute la maison", kind: "gite", capacity: 11, minNights: 1, contains: [], image: IMG + "facade.jpg",
       note: "5 chambres : 3 lits doubles et 5 lits simples, 2 salles de bain, 170 m²" },

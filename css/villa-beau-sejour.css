@@ -1,173 +1,99 @@
-/* Villa Beau Séjour : habillage du gabarit du site livré Brin d'Ardèche (css/style.css copié tel quel).
-   Couleurs prélevées sur les photos de la maison (01-Plan.md) : orange des carreaux de la salle de bain,
-   blanc et noir du carrelage de l'entrée, pierre de la façade, ciel de Murat.
-   Titres en Libre Caslon Text, texte en Albert Sans (celle du gabarit). Chargée après style.css. */
+/* Villa Beau Séjour, V2 : habillage du gabarit du site livré de T'Nature (reset, tokens, style et polices copiés
+   tels quels). Les jetons de couleur et de police sont remplacés par ceux de la villa, prélevés sur ses photos :
+   orange des carreaux de la salle de bain (#AD4E2C), blanc et noir du sol de l'entrée, pierre de la façade,
+   ciel de Murat. Titres en Libre Caslon Text, texte en Albert Sans. Chargée en dernier. */
 
-@font-face{font-family:'Libre Caslon Text';font-style:normal;font-weight:400;font-display:swap;src:url(../fonts/libre-caslon-400-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
-@font-face{font-family:'Libre Caslon Text';font-style:normal;font-weight:400;font-display:swap;src:url(../fonts/libre-caslon-400-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
-@font-face{font-family:'Libre Caslon Text';font-style:normal;font-weight:700;font-display:swap;src:url(../fonts/libre-caslon-700-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
-@font-face{font-family:'Libre Caslon Text';font-style:normal;font-weight:700;font-display:swap;src:url(../fonts/libre-caslon-700-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
-@font-face{font-family:'Libre Caslon Text';font-style:italic;font-weight:400;font-display:swap;src:url(../fonts/libre-caslon-400-italic-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
-@font-face{font-family:'Libre Caslon Text';font-style:italic;font-weight:400;font-display:swap;src:url(../fonts/libre-caslon-400-italic-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Libre Caslon Text';font-style:normal;font-weight:400;font-display:swap;src:url(../assets/polices/libre-caslon-400-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Libre Caslon Text';font-style:normal;font-weight:400;font-display:swap;src:url(../assets/polices/libre-caslon-400-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1E00-1E9F, U+20A0-20AB, U+20AD-20C4, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Libre Caslon Text';font-style:italic;font-weight:400;font-display:swap;src:url(../assets/polices/libre-caslon-400-italic-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Libre Caslon Text';font-style:normal;font-weight:700;font-display:swap;src:url(../assets/polices/libre-caslon-700-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Albert Sans';font-style:normal;font-weight:400 700;font-display:swap;src:url(../assets/polices/albert-sans-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Albert Sans';font-style:normal;font-weight:400 700;font-display:swap;src:url(../assets/polices/albert-sans-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1E00-1E9F, U+20A0-20AB, U+20AD-20C4, U+2C60-2C7F, U+A720-A7FF}
 
 :root{
-  --ecru:#F7F3EC;--pierre:#ECE5DA;--ciel:#E4ECF7;--rose:#F5E4DA;
-  --volet:#AD4E2C;--volet-clair:#D9825C;--volet-fonce:#8E3D21;
-  --nuit:#24211E;--nuit-2:#1C1A17;--texte:#24211E;--doux:#5F574F;--blanc:#fff;
-  --ft:'Libre Caslon Text',Georgia,serif;--fn:'Libre Caslon Text',Georgia,serif;--fc:'Albert Sans',system-ui,sans-serif;
-  --ombre:0 10px 34px rgba(36,33,30,.13);
-  --obt-accent:#AD4E2C;--obt-accent-text:#fff;--obt-bg:#fff;--obt-text:#24211E;--obt-line:#E2D9CC;--obt-free:#F5E4DA;--obt-radius:14px;--obt-title-font:'Libre Caslon Text',Georgia,serif;
+  --c-encre:#24211E;--c-encre-doux:#5F574F;--c-blanc:#FFFFFF;
+  --c-ivoire:#F7F3EC;--c-creme:#EFE7DB;--c-sable:#ECE5DA;--c-peche:#F5E4DA;--c-abricot:#E9C2AC;--c-terre:#D8CDBE;
+  --c-rose-poudre:#F5E4DA;--c-rose:#D9825C;--c-corail:#C2643B;--c-framboise:#8E3D21;
+  --c-bois-rose:#AD4E2C;--c-bois-rose-sombre:#8E3D21;--c-bois-rose-fond:#AD4E2C;--c-terre-texte:#6B4A2E;
+  --c-mauve:#E4ECF7;--c-ocre:#C9A227;
+  --bordure-douce:rgba(216,205,190,.7);
+  --degrade-logo:linear-gradient(100deg,#AD4E2C 0%,#C2643B 30%,#E9C2AC 65%,#ECE5DA 100%);
+  --f-titre:'Libre Caslon Text',Georgia,serif;
+  --f-ui:'Albert Sans','Helvetica Neue',Arial,sans-serif;
+  --f-corps:'Albert Sans','Segoe UI',Helvetica,Arial,sans-serif;
+  --fs-h1:clamp(2.2rem,4.6vw,4rem);
+  --fs-h2:clamp(1.8rem,3.4vw,2.8rem);
+  --lh-titre:1.12;
+  --obt-title-font:'Libre Caslon Text',Georgia,serif;
+  --h-logo:40px;
 }
-body{background:var(--ecru)}
-h1,h2,h3,.case__titre,.chcar__nom,.equip-cat h4,.info b,.marches__liste b{font-family:var(--ft);font-weight:400;letter-spacing:-.01em}
-h1,h2{line-height:1.16}
-.couchages h3,.case__titre,.equip-cat h4,.acces h3,.ailleurs h3{font-weight:700}
-em.it{font-style:italic;font-weight:400;color:var(--volet)}
-.surtitre{color:var(--volet)}
-.btn:hover{background:var(--volet-fonce);border-color:var(--volet-fonce)}
+h1,h2,.hero__titre,.modale__titre{font-weight:400;letter-spacing:-.01em}
 
-/* le motif de la maison : le sol de l'entrée, octogones blancs et cabochons noirs */
-.frise{height:26px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='26' height='26'%3E%3Crect width='26' height='26' fill='%23F7F3EC'/%3E%3Cpath d='M7 .5h12L25.5 7v12L19 25.5H7L.5 19V7z' fill='none' stroke='%23D8CDBE'/%3E%3Cpath d='M0 0h5L0 5zM26 0v5l-5-5zM0 26v-5l5 5zM26 26h-5l5-5z' fill='%2324211E'/%3E%3C/svg%3E") repeat-x center/26px 26px;border-block:1px solid #E2D9CC}
+/* le logo est un dessin en ligne (carreau de l'entrée et nom) : largeur suivant sa hauteur */
+.logo__image{width:auto;height:var(--h-logo,40px)}
+.loader__logo .logo__image{height:clamp(46px,7vw,78px);filter:drop-shadow(0 2px 14px rgba(0,0,0,.35))}
+.pied__logo .logo__image{height:44px}
+.encadre-equipe__portrait--embleme{display:grid;place-items:center;width:84px;height:84px;border-radius:50%;background:var(--c-blanc);flex:none}
+.encadre-equipe__portrait--embleme svg{width:46px;height:46px}
 
-/* ---------- en-tête : clair dès l'arrivée, le téléphone à côté du bouton Réserver ---------- */
-.entete{background:rgba(247,243,236,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
-.entete .logo,.entete .menu a{color:var(--nuit)}
-.entete .menu a:hover,.entete.est-plein .menu a:hover{background:var(--pierre)}
-.logo{gap:10px;font-size:22px}
-.logo svg{width:30px;height:30px;color:var(--nuit)}
-.logo svg .cabochon{fill:var(--volet)}
-.logo span{font-family:var(--ft);font-style:italic;font-weight:400;font-size:1.02em}
-.entete__cta{display:flex;align-items:center;gap:14px}
-.entete__tel{font-weight:700;font-size:15px;text-decoration:none;color:var(--nuit);white-space:nowrap;display:inline-flex;align-items:center;gap:6px}
-.entete__tel svg{width:17px;height:17px;color:var(--volet)}
-.entete__tel:hover{color:var(--volet)}
-.entete__cta .btn,.entete.est-plein .entete__cta .btn{background:var(--volet);color:#fff;border-color:var(--volet)}
-.entete__cta .btn:hover{background:var(--volet-fonce);border-color:var(--volet-fonce)}
-.burger,.entete.est-plein .burger{background:var(--pierre);color:var(--nuit)}
-@media(max-width:1180px){.entete__tel span{display:none}}
+/* le téléphone dans l'en-tête, avant Réserver */
+.entete__tel{display:inline-flex;align-items:center;gap:.4rem;font-family:var(--f-ui);font-weight:600;font-size:.95rem;text-decoration:none;color:var(--c-encre);white-space:nowrap}
+.entete__tel svg{width:18px;height:18px;color:var(--c-bois-rose)}
+.entete[data-etat="transparent"] .entete__tel,.entete[data-etat="transparent"] .entete__tel svg{color:#fff}
+@media (max-width:1100px){.entete__tel span{display:none}}
 
-/* ---------- écran d'entrée : la façade dans une arche, le logo dans le ciel ---------- */
-.intro-actif .intro{background:var(--ecru)}
-.intro__arche{position:relative;width:min(640px,88vw);aspect-ratio:4/3;border-radius:50% 50% 22px 22px/36% 36% 22px 22px;overflow:hidden;box-shadow:0 30px 80px rgba(36,33,30,.25);animation:introFondu .7s ease-out both}
-.intro__fond{position:absolute;inset:0;animation:none}
-.intro__fond img{width:100%;height:100%;object-fit:cover;object-position:50% 50%}
-.intro__arche:after{content:"";position:absolute;inset:0 0 52% 0;background:linear-gradient(180deg,rgba(22,40,74,.42),rgba(22,40,74,0));pointer-events:none}
-.intro__txt{position:absolute;z-index:2;left:0;right:0;top:10%;padding:0;text-align:center;animation:introTxt .8s .3s ease-out both}
-.intro__nom{display:inline-flex;align-items:center;gap:12px;font-family:var(--ft);font-style:italic;font-weight:400;font-size:clamp(28px,4.6vw,46px);color:#fff;text-shadow:0 2px 14px rgba(20,40,80,.45)}
-.intro__nom svg{width:clamp(30px,4.4vw,44px);height:auto;color:#fff;filter:drop-shadow(0 2px 10px rgba(20,40,80,.4))}
-.intro__nom svg .cabochon{fill:#fff}
+/* le héros : le lieu au-dessus du titre, le téléphone en second bouton */
+.hero__lieu{font-family:var(--f-ui);font-weight:600;font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;margin:0 0 1rem;opacity:.95}
+.btn--tel{display:inline-flex;align-items:center;gap:.5rem}
+.btn--tel svg{width:18px;height:18px}
 
-/* ---------- héros : clair, le texte à gauche, une arche où passent trois photos à leur taille ---------- */
-.hero.hero--arche{background:var(--ecru);color:var(--texte);min-height:0;display:block;padding:118px 0 128px}
-.hero--arche .hero__corps{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;padding:24px 24px 34px}
-.hero--arche h1{font-size:clamp(34px,4.1vw,58px);max-width:15ch;color:var(--nuit)}
-.hero--arche .hero__sous{color:var(--doux);opacity:1;max-width:40ch}
-.hero__lieu{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--volet);margin-bottom:16px}
-.hero__lieu:before{content:"";width:26px;height:2px;background:currentColor}
-.hero__arche{position:relative;justify-self:end;width:100%;max-width:600px;aspect-ratio:4/3;border-radius:50% 50% 22px 22px/36% 36% 22px 22px;overflow:hidden;box-shadow:0 26px 70px rgba(36,33,30,.22);background:var(--pierre)}
-.hero__arche .hero__bg{position:absolute;inset:0}
-.hero__arche .hero__bg:after{display:none}
-.hero__arche .hero__fond{background-size:cover;background-position:center}
-.hero__legende{position:absolute;right:18px;bottom:16px;z-index:2;background:rgba(247,243,236,.92);color:var(--nuit);border-radius:999px;padding:6px 14px;font-size:13px;font-weight:700}
-.btn--tel{background:#fff;color:var(--nuit);border-color:#E2D9CC}
-.btn--tel svg{width:18px;height:18px;color:var(--volet)}
-.btn--tel:hover{background:var(--pierre);border-color:var(--pierre);color:var(--nuit)}
-.point__ico{background:var(--rose);color:var(--volet)}
-.point{box-shadow:0 14px 40px rgba(36,33,30,.16)}
-@media(max-width:900px){
-  .hero.hero--arche{padding:96px 0 150px}
-  .hero--arche .hero__corps{grid-template-columns:1fr;gap:28px;padding-bottom:20px}
-  .hero__arche{justify-self:stretch;max-width:none;order:-1}
-}
+/* crédits des photos libres, sous les activités */
+.credits-activites{margin-top:1.5rem;text-align:center;font-size:.8rem;color:var(--c-encre-doux)}
+.credits-activites a{color:inherit}
 
-/* ---------- sections : plus de fonds foncés, la pierre de la façade à la place ---------- */
-.fonce,.contact{background:var(--pierre);color:var(--texte)}
-.fonce .section__tete p{color:var(--doux)}
-.fonce .surtitre{color:var(--volet)}
-.fonce .btn--clair{background:var(--volet);color:#fff;border-color:var(--volet)}
-.fonce .btn--clair:hover{background:var(--volet-fonce);border-color:var(--volet-fonce);color:#fff}
-.ciel{background:var(--ciel)}
-.section:after,.fonce:after,#contact:after,#chambres:before,#experiences:before,#activites:before,#activites:after{background-image:url(../images/cabochon.svg);opacity:.75}
-#galerie:after{display:none}
-#activites .centre:before{background-image:url(../images/cabochon.svg)}
-@media(max-width:700px){.section:after,.section:before,#activites .centre:before{display:none}}
-.puce{background:var(--rose)}
-.maison p{color:var(--doux)}
-.maison .puce{background:#fff;color:var(--nuit)}
-.couchages li{border-bottom-color:#EBE3D8}
-.couchages li b{color:var(--volet)}
-.panneau:after{background:linear-gradient(0deg,rgba(36,33,30,.86) 0,rgba(36,33,30,.08) 62%)}
-.activite:before{background:linear-gradient(180deg,rgba(36,33,30,.42) 0,rgba(36,33,30,.22) 40%,rgba(28,26,23,.9) 100%)}
-.activite .credit{opacity:.9}
-.voir{background:var(--volet)}
-.vis__vignettes img.est-actif{border-color:var(--volet)}
+/* tous les équipements, par catégories */
+.equip-villa{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.5rem}
+.equip-villa__cat h3{font-family:var(--f-titre);font-weight:400;font-size:1.25rem;margin-bottom:.5rem}
+.equip-villa__cat ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem}
+.equip-villa__cat li{display:flex;gap:.5rem;align-items:flex-start;font-size:.95rem}
+.equip-villa__cat svg{flex:none;width:18px;height:18px;margin-top:.15rem;color:var(--c-bois-rose)}
 
-/* ---------- compris dans le séjour : petits blocs sur deux lignes ---------- */
-.compris{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;max-width:900px}
-.compris__bloc{display:flex;align-items:center;gap:14px;background:#fff;border-radius:16px;padding:16px 18px;box-shadow:0 6px 20px rgba(36,33,30,.07);font-weight:600;font-size:16px}
-.compris__bloc svg{flex:none;width:40px;height:40px;padding:8px;border-radius:12px;background:var(--rose);color:var(--volet)}
-@media(max-width:800px){.compris{grid-template-columns:1fr 1fr}}
-@media(max-width:420px){.compris__bloc{font-size:15px;padding:12px;gap:10px}.compris__bloc svg{width:34px;height:34px;padding:6px}}
+/* questions fréquentes, après le formulaire */
+.faq-villa{max-width:860px;margin:clamp(2.5rem,6vw,4rem) auto 0}
+.faq-villa h2{text-align:center;margin-bottom:1.2rem}
+.faq-villa__q{background:var(--c-blanc);border:1px solid var(--bordure-douce);border-radius:var(--r-carte);margin-bottom:.75rem}
+.faq-villa__q summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1rem 1.25rem}
+.faq-villa__q summary::-webkit-details-marker{display:none}
+.faq-villa__q summary h3{font-family:var(--f-titre);font-weight:400;font-size:clamp(1.05rem,1.8vw,1.25rem);margin:0}
+.faq-villa__pm{flex:none;width:34px;height:34px;border-radius:50%;background:var(--c-peche);color:var(--c-bois-rose);display:grid;place-items:center;font-size:1.4rem;line-height:1}
+.faq-villa__pm::before{content:"+"}
+.faq-villa__q[open] .faq-villa__pm::before{content:"\2212"}
+.faq-villa__q p{margin:0;padding:0 1.25rem 1.1rem;color:var(--c-encre-doux)}
 
-/* ---------- les hôtes : la forme validée aux Chabriers (grande photo verticale, prénom en grand, citations) ---------- */
-.hotes{display:grid;grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr);gap:56px;align-items:center}
-.hotes__photo{border-radius:28px 28px 22px 22px;overflow:hidden;box-shadow:var(--ombre);max-width:420px;aspect-ratio:3/4;background:var(--pierre)}
-.hotes__photo img{width:100%;height:100%;object-fit:cover}
-.hotes h2{font-size:clamp(48px,6vw,78px);font-style:italic;font-weight:400;color:var(--nuit);margin:4px 0 12px}
-.hotes .chapeau{font-size:19px;color:var(--doux);max-width:46ch}
-.citations{list-style:none;display:grid;gap:14px;margin-top:26px}
-.citations li{background:#fff;border-radius:18px;padding:18px 22px;box-shadow:0 6px 20px rgba(36,33,30,.07);border-left:4px solid var(--volet)}
-.citations q{display:block;font-family:var(--ft);font-style:italic;font-size:18px;line-height:1.45;quotes:"«\00a0" "\00a0»"}
-.citations cite{display:block;margin-top:8px;font-style:normal;font-size:14px;font-weight:600;color:var(--doux)}
-@media(max-width:900px){.hotes{grid-template-columns:1fr;gap:30px}.hotes__photo{max-width:340px}}
+/* la page des mentions */
+.page-mentions .entete{position:sticky;background:var(--c-ivoire);box-shadow:var(--ombre-header)}
+.mentions{padding-top:clamp(2rem,6vw,4rem)}
+.mentions__texte{max-width:var(--largeur-texte)}
+.mentions__texte h1{font-family:var(--f-titre);font-weight:400;font-size:var(--fs-h2);margin-bottom:1rem}
+.mentions__texte h2{font-family:var(--f-titre);font-weight:400;font-size:1.4rem;margin:1.6rem 0 .5rem}
+.mentions__texte ul{padding-left:1.2rem}
 
-/* ---------- activités : les autres sorties qu'elle cite ---------- */
-.ailleurs{margin-top:34px}
-.ailleurs h3{font-size:22px;margin-bottom:12px}
-.ailleurs .puces{margin:0}
-.ailleurs .puce{background:#fff;font-weight:600}
-.ailleurs .puce b{color:var(--volet);font-weight:700}
-
-/* ---------- contact : clair, la carte et l'accès dans la colonne de gauche ---------- */
-.contact__fond{display:none}
-.infos{background:#fff;border:0;box-shadow:var(--ombre)}
-.info,.info:hover{color:var(--texte)}
-.info__ico{background:var(--rose);color:var(--volet);box-shadow:none}
-.carte{border-radius:28px;overflow:hidden;box-shadow:var(--ombre);background:#fff;min-height:260px;flex:1;display:flex}
-.carte iframe{border:0;width:100%;min-height:260px;flex:1}
-.acces{background:#fff;border-radius:28px;box-shadow:var(--ombre);padding:22px 26px}
-.acces h3{font-size:21px;margin-bottom:10px}
-.acces ul{list-style:none;display:grid;gap:8px}
-.acces li{display:flex;justify-content:space-between;gap:14px;border-bottom:1px solid #EFE8DE;padding-bottom:8px;font-size:16px}
-.acces li:last-child{border:0;padding-bottom:0}
-.acces li b{font-weight:700;white-space:nowrap}
-form.demande{color:var(--texte)}
-.champ input,.champ textarea{border-color:#DCD2C4}
-.champ input:focus,.champ textarea:focus{outline-color:var(--rose)}
-.demande__ok{background:var(--rose)}
-
-/* ---------- questions fréquentes, après le formulaire ---------- */
-.faq{max-width:860px;margin:56px auto 0}
-.faq h2{font-size:clamp(28px,3.6vw,40px);margin-bottom:18px;text-align:center}
-.faq .faq-q{background:#fff;border:1px solid #E6DDD0}
-.faq .faq-q summary{font-family:var(--ft);font-weight:400;color:var(--nuit)}
-.faq .faq-q .pm{background:var(--rose);color:var(--volet)}
-.faq .faq-q p{color:var(--doux)}
-
-/* ---------- pied de page et barre d'appel sur téléphone ---------- */
-.pied{background:var(--nuit);color:#CFC6BA}
-.pied b:first-child{font-family:var(--ft);font-style:italic;font-weight:400}
-.pied__bas{border-top-color:rgba(255,255,255,.14)}
-.pied__credit a{color:#CFC6BA}
-.flottant{display:none!important}
+/* la barre d'appel fixe sur téléphone */
 .barre-appel{display:none}
-@media(max-width:760px){
-  .barre-appel{display:grid;grid-template-columns:1fr 1fr;gap:8px;position:fixed;z-index:45;left:10px;right:10px;bottom:10px;padding:8px;border-radius:999px;background:rgba(255,255,255,.96);box-shadow:0 10px 30px rgba(36,33,30,.28)}
-  .barre-appel a{display:flex;align-items:center;justify-content:center;gap:8px;padding:13px 10px;border-radius:999px;font-weight:700;font-size:16px;text-decoration:none;color:var(--nuit);background:var(--pierre)}
-  .barre-appel a.reserver{background:var(--volet);color:#fff}
+@media (max-width:767px){
+  .barre-appel{display:grid;grid-template-columns:1fr 1fr;gap:8px;position:fixed;z-index:90;left:10px;right:10px;bottom:10px;padding:8px;border-radius:999px;background:rgba(255,255,255,.97);box-shadow:0 10px 30px rgba(36,33,30,.28)}
+  .barre-appel a{display:flex;align-items:center;justify-content:center;gap:8px;padding:12px 10px;border-radius:999px;font-family:var(--f-ui);font-weight:700;font-size:1rem;text-decoration:none;color:var(--c-encre);background:var(--c-sable)}
+  .barre-appel a.reserver{background:var(--c-bois-rose-fond);color:#fff}
   .barre-appel svg{width:18px;height:18px}
-  .pied{padding-bottom:110px}
+  .pied{padding-bottom:96px}
 }
 
-/* ---------- mentions légales ---------- */
-.page-legale{background:var(--ecru)}
+/* les pastilles des cartes de chambre restent des pilules, même quand la carte réserve trois lignes */
+.carte-chambre__puces{align-content:flex-start;align-items:flex-start}
+
+/* sur téléphone, le titre du héros (plus long que celui de T'Nature) se replie et les deux boutons s'empilent */
+@media (max-width:767px){
+  .hero__titre{font-size:clamp(1.7rem,7.4vw,2.2rem);max-width:100%;overflow-wrap:break-word}
+  .hero__ctas{flex-wrap:wrap;justify-content:center;white-space:normal}
+  .hero__ctas .btn{width:100%;max-width:340px;justify-content:center;white-space:normal}
+}
